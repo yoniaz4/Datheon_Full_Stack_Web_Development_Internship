@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yohannes Azmeraw | Junior Software Engineer</title>
+  <meta name="description" content="Portfolio of Yohannes Azmeraw, a junior software engineer in Debre Markos, Ethiopia, building React websites and web apps for small businesses.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+Ethiopic:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Apply saved or device theme before paint to avoid a flash
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="navbar">
+    <a href="#hero" class="logo">Yohannes Azmeraw</a>
+    <div class="nav-tools">
+      <button id="theme-btn" aria-label="Switch to dark theme"></button>
+      <button id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    </div>
+    <nav id="nav-links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="hero">
+      <figure class="photo">
+        <img src="assets/profile.jpg" alt="Portrait of Yohannes Azmeraw" width="320" height="320" onerror="this.remove()">
+      </figure>
+      <div class="hero-text">
+      <p class="amharic" lang="am" aria-hidden="true">ሰላም</p>
+      <h1>I'm Yohannes Azmeraw, a junior software engineer in Debre Markos.</h1>
+      <p class="lead">I build reliable, affordable websites and software for small companies, with React on the front end and PHP on the back end.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">See my projects</a>
+        <a class="btn outline" href="assets/Yohannes-Azmeraw-CV.pdf" download>Download CV</a>
+      </div>
+    </div>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I'm a 4th-year Software Engineering student at Debre Markos University. Alongside my studies I take freelance work, building websites and software directly for clients, and I work as an AI data contributor and English-Amharic translator.</p>
+      <p>I lead student project teams at university, so I'm used to splitting up work, writing code and keeping everyone moving. I learn quickly and care about delivering software that works.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Front-end</dt><dd>React, JavaScript (ES6+), HTML5, CSS3 (Grid, Flexbox, custom properties), responsive design</dd></div>
+        <div><dt>Back-end</dt><dd>PHP</dd></div>
+        <div><dt>Tools</dt><dd>Git, GitHub, Vite, npm, VS Code, Vercel</dd></div>
+        <div><dt>Concepts</dt><dd>Component-based architecture, client-side routing, state management with hooks, form validation, dark and light theming, accessibility and SEO basics</dd></div>
+        <div><dt>Integrations</dt><dd>Fetch API, Formspree</dd></div>
+        <div><dt>Languages</dt><dd>Amharic (fluent), English (good)</dd></div>
+      </dl>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <p class="hint">Select a project to see details.</p>
+      <div class="project-list" id="project-grid"></div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li><h3>Freelance Software Developer</h3><p>Build websites and software for clients. I work directly with them to understand what they need and deliver at an affordable price.</p></li>
+        <li><h3>AI Data Contributor</h3><p>Contribute data to AI projects.</p></li>
+        <li><h3>English-Amharic Translator</h3><p>Translate content between English and Amharic.</p></li>
+        <li><h3>Team Leader, Class Software Projects <span>Debre Markos University</span></h3><p>Lead student teams, coordinate work between members, and combine hands-on coding with planning and communication.</p></li>
+      </ol>
+      <p class="edu"><strong>Education:</strong> B.Sc. in Software Engineering (4th year), Debre Markos University, Ethiopia.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Need a website or app for your business? Send me a message.</p>
+      <ul class="contact-list">
+        <li><a href="mailto:yoniaz110@gmail.com">yoniaz110@gmail.com</a></li>
+        <li><a href="tel:+251988005296">+251 988 005 296</a></li>
+        <li><a href="https://github.com/yoniaz4" target="_blank" rel="noopener">GitHub: yoniaz4</a></li>
+        <li><a href="https://linkedin.com/in/yohannes-azmeraw-b47112401" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer><p>© 2026 Yohannes Azmeraw. Debre Markos, Ethiopia.</p></footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-box">
+      <button id="modal-close" aria-label="Close">✕</button>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+      <p><strong>Tech:</strong> <span id="modal-tech"></span></p>
+      <div class="actions">
+        <a id="modal-live" class="btn" target="_blank" rel="noopener">Open live site</a>
+        <a id="modal-code" class="btn outline" target="_blank" rel="noopener">View code</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
