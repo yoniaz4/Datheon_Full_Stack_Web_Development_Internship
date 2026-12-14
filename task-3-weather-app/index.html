@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather Dashboard</title>
+  <meta name="description" content="Search any city for live weather and a 5-day forecast.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="clear-day">
+  <main class="app">
+    <h1>Weather Dashboard</h1>
+
+    <form id="search-form" class="search">
+      <label for="city-input" class="sr-only">City name</label>
+      <input id="city-input" type="text" placeholder="Search a city, e.g. Addis Ababa" autocomplete="off" required>
+      <button type="submit">Search</button>
+      <button type="button" id="unit-btn" aria-label="Switch units">°C</button>
+    </form>
+
+    <p id="error" class="error" role="alert" hidden></p>
+    <div id="spinner" class="spinner" role="status" aria-label="Loading" hidden></div>
+
+    <p id="hint" class="hint">Search for any city in the world to see its current weather.</p>
+
+    <section id="weather" hidden>
+      <div class="current">
+        <div>
+          <h2 id="city"></h2>
+          <p id="desc" class="desc"></p>
+          <p id="temp" class="temp"></p>
+          <p id="feels" class="feels"></p>
+        </div>
+        <img id="icon" alt="" width="120" height="120">
+      </div>
+
+      <div class="stats">
+        <div><span>Humidity</span><strong id="humidity"></strong></div>
+        <div><span>Wind</span><strong id="wind"></strong></div>
+        <div><span>Pressure</span><strong id="pressure"></strong></div>
+      </div>
+
+      <h3>5-day forecast</h3>
+      <div id="forecast" class="forecast"></div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
