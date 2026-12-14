@@ -2,7 +2,7 @@
 
 Personal portfolio of **Yohannes Azmeraw**, junior software engineer from Debre Markos, Ethiopia.
 
-**Live demo:** https://YOUR-SITE.netlify.app
+**Live demo:** https://portfoliodathoninternship.vercel.app/
 
 ## Features
 - Responsive layout with Flexbox and CSS Grid, designed mobile-first
