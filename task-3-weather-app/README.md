@@ -1,6 +1,6 @@
 # Weather Dashboard
 
-**Live demo:** https://YOUR-WEATHER-SITE.netlify.app
+**Live demo:** 
 
 Search any city to get live weather and a 5-day forecast.
 
